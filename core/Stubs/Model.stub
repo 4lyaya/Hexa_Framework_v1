@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\App\Models;
+
+use Hexa\Core\Model;
+
+class {{name}} extends Model
+{
+    protected string $table = '{{table}}';
+
+    /** @var list<string> */
+    protected array $fillable = [];
+}

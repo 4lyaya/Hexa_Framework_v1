@@ -1,0 +1,16 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\App\UseCases\Handlers;
+
+use Hexa\App\UseCases\Commands\{{name}};
+
+final class {{name}}Handler
+{
+    public function handle({{name}} $command): mixed
+    {
+        // TODO: implement handler logic
+        return null;
+    }
+}

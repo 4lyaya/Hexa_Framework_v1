@@ -1,0 +1,14 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\App\DTOs;
+
+use Hexa\Core\DTO;
+
+final class {{name}} extends DTO
+{
+    public function __construct(
+        // public readonly string $field,
+    ) {}
+}

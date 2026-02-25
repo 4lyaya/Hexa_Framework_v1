@@ -1,0 +1,21 @@
+<?php
+
+declare(strict_types=1);
+
+use Hexa\Core\Schema;
+
+return new class {
+    public function up(): void
+    {
+        Schema::create('{{table}}', static function ($table): void {
+            $table->id();
+            // $table->string('name');
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('{{table}}');
+    }
+};

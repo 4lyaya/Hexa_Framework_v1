@@ -1,0 +1,19 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\Database\Seeders;
+
+use Hexa\Core\Database;
+
+class {{name}}Seeder
+{
+    public function run(): void
+    {
+        $db = Database::getInstance()->getConnection();
+
+        // TODO: seed {{table}}
+        // $stmt = $db->prepare("INSERT INTO {{table}} (column) VALUES (?)");
+        // $stmt->execute(['value']);
+    }
+}

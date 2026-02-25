@@ -1,0 +1,18 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\App\Actions;
+
+use Hexa\Core\Action;
+
+/**
+ * {{name}} — single-responsibility action.
+ */
+final class {{name}} extends Action
+{
+    public function execute(mixed ...$args): mixed
+    {
+        // TODO: implement action logic
+    }
+}

@@ -1,0 +1,7 @@
+/vendor
+/node_modules
+/.env
+/storage/framework/views/*.php
+/storage/logs/*.log
+.DS_Store
+Thumbs.db

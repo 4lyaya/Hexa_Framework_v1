@@ -1,0 +1,67 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Hexa\App\Controllers;
+
+use Hexa\Core\Controller;
+use Hexa\Core\Request;
+
+class {{name}} extends Controller
+{
+    /** GET /{{view}} */
+    public function index(): string
+    {
+        return $this->render('{{view}}.index');
+    }
+
+    /** GET /{{view}}/create */
+    public function create(): string
+    {
+        return $this->render('{{view}}.create');
+    }
+
+    /** POST /{{view}} */
+    public function store(Request $request): never
+    {
+        $data = $this->validate($request, [
+            // 'field' => 'required|min:3',
+        ]);
+
+        // TODO: persist $data
+
+        $this->redirectWith('/{{view}}', 'success', 'Created successfully!');
+    }
+
+    /** GET /{{view}}/{id} */
+    public function show(Request $request, int $id): string
+    {
+        return $this->render('{{view}}.show');
+    }
+
+    /** GET /{{view}}/{id}/edit */
+    public function edit(Request $request, int $id): string
+    {
+        return $this->render('{{view}}.edit');
+    }
+
+    /** PUT /{{view}}/{id} */
+    public function update(Request $request, int $id): never
+    {
+        $data = $this->validate($request, [
+            // 'field' => 'required',
+        ]);
+
+        // TODO: update record $id with $data
+
+        $this->redirectWith('/{{view}}', 'success', 'Updated successfully!');
+    }
+
+    /** DELETE /{{view}}/{id} */
+    public function destroy(Request $request, int $id): never
+    {
+        // TODO: delete record $id
+
+        $this->redirectWith('/{{view}}', 'success', 'Deleted.');
+    }
+}

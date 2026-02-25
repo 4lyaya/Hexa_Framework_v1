@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "directory-tree": "^3.6.0",
+    "fs-extra": "^11.3.3"
+  }
+}
